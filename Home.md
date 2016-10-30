@@ -1,1 +1,1 @@
-Welcome to the DotFiles wiki!
+Welcome to the dotfiles wiki!
